@@ -9,7 +9,7 @@
   }
  },
  "scan": {
-  "source": "keyless JSON-RPC storage scan of SubtensorModule.Axons, 2026-12-04",
+  "source": "keyless JSON-RPC storage scan of SubtensorModule.Axons, 2026-12-03 UTC",
   "test": {
    "block": 8581471,
    "spec": 498,
