@@ -1,0 +1,71 @@
+name: gate
+
+# One manual run of the official Bittensor SDK against the target subnets.
+# Read-only: no secrets, no wallet, no keys, no extrinsics.
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: gate
+  cancel-in-progress: false
+
+jobs:
+  probe:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    env:
+      PYTHONUNBUFFERED: "1"
+      PIP_DISABLE_PIP_VERSION_CHECK: "1"
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+
+      - uses: actions/setup-python@5fda3b95a4ea91299a34e894583c3862153e4b97 # v7.0.0
+        with:
+          python-version: "3.12"
+
+      - name: Install bittensor 11.3.8 (runner only)
+        timeout-minutes: 4
+        run: |
+          python -m pip install --no-input "bittensor==11.3.8"
+          python -m pip freeze > pip-freeze.txt
+          cat pip-freeze.txt
+
+      - name: Read metagraphs
+        timeout-minutes: 12
+        run: python probe.py run --targets targets.json --out results.jsonl --env env.json --deadline-min 10
+
+      - name: Upload read results
+        if: always()
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        with:
+          name: gate-results
+          path: |
+            results.jsonl
+            env.json
+            pip-freeze.txt
+          if-no-files-found: warn
+          retention-days: 30
+
+      - name: CLI forms (diagnostic, not counted)
+        if: always()
+        continue-on-error: true
+        timeout-minutes: 5
+        run: python probe.py cli --targets targets.json --out cli.jsonl --deadline-min 4
+
+      - name: Upload CLI results
+        if: always()
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        with:
+          name: gate-cli
+          path: cli.jsonl
+          if-no-files-found: warn
+          retention-days: 30
+
+      - name: Job summary
+        if: always()
+        run: python probe.py summary --targets targets.json --results results.jsonl --cli cli.jsonl --env env.json | tee -a "$GITHUB_STEP_SUMMARY"

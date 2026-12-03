@@ -1,0 +1,394 @@
+{
+ "sdk": {
+  "package": "bittensor",
+  "version": "11.3.8",
+  "wheel_sha256": "e4fec88ba812bb44e007e4383bdfa585f782f131f16c7655a9872d1e8e96866a",
+  "expected_file_sha256": {
+   "bittensor/metagraph.py": "cc15aefff85bd0f343e56e06816c4226d96695675362c9bd10dbe285c551edea",
+   "bittensor/cli/metagraph_view.py": "4d24aacf1e46759e5ae1e63f6e07880baf48e3032b2cde36175c4e0ed0105b8c"
+  }
+ },
+ "scan": {
+  "source": "keyless JSON-RPC storage scan of SubtensorModule.Axons, 2026-12-04",
+  "test": {
+   "block": 8581471,
+   "spec": 498,
+   "subnets": 667,
+   "flagged_neurons": 93,
+   "flagged_subnets": 26
+  },
+  "finney": {
+   "block": 9642981,
+   "spec": 498,
+   "subnets": 133,
+   "axon_entries": 5343,
+   "flagged_neurons": 0
+  }
+ },
+ "controls_selected": {
+  "rule": "unflagged netuids with the most registered neurons serving a valid IPv4 axon and none out of range",
+  "test_block": 8581685,
+  "finney_block": 9643195
+ },
+ "targets": [
+  {
+   "network": "test",
+   "netuid": 13,
+   "role": "flagged",
+   "scan_bad_uids": [
+    29
+   ]
+  },
+  {
+   "network": "test",
+   "netuid": 25,
+   "role": "flagged",
+   "scan_bad_uids": [
+    1,
+    109
+   ]
+  },
+  {
+   "network": "test",
+   "netuid": 36,
+   "role": "flagged",
+   "scan_bad_uids": [
+    4
+   ]
+  },
+  {
+   "network": "test",
+   "netuid": 38,
+   "role": "flagged",
+   "scan_bad_uids": [
+    1,
+    6
+   ]
+  },
+  {
+   "network": "test",
+   "netuid": 41,
+   "role": "flagged",
+   "scan_bad_uids": [
+    10
+   ]
+  },
+  {
+   "network": "test",
+   "netuid": 51,
+   "role": "flagged",
+   "scan_bad_uids": [
+    10,
+    81,
+    87,
+    93,
+    94,
+    98,
+    99,
+    100,
+    102
+   ]
+  },
+  {
+   "network": "test",
+   "netuid": 61,
+   "role": "flagged",
+   "scan_bad_uids": [
+    183,
+    186
+   ]
+  },
+  {
+   "network": "test",
+   "netuid": 74,
+   "role": "flagged",
+   "scan_bad_uids": [
+    16
+   ]
+  },
+  {
+   "network": "test",
+   "netuid": 76,
+   "role": "flagged",
+   "scan_bad_uids": [
+    108
+   ]
+  },
+  {
+   "network": "test",
+   "netuid": 79,
+   "role": "flagged",
+   "scan_bad_uids": [
+    32,
+    33
+   ]
+  },
+  {
+   "network": "test",
+   "netuid": 87,
+   "role": "flagged",
+   "scan_bad_uids": [
+    77,
+    119
+   ]
+  },
+  {
+   "network": "test",
+   "netuid": 88,
+   "role": "flagged",
+   "scan_bad_uids": [
+    53,
+    73,
+    87
+   ]
+  },
+  {
+   "network": "test",
+   "netuid": 89,
+   "role": "flagged",
+   "scan_bad_uids": [
+    46,
+    47,
+    53
+   ]
+  },
+  {
+   "network": "test",
+   "netuid": 92,
+   "role": "flagged",
+   "scan_bad_uids": [
+    109
+   ]
+  },
+  {
+   "network": "test",
+   "netuid": 93,
+   "role": "flagged",
+   "scan_bad_uids": [
+    97,
+    98,
+    101,
+    102
+   ]
+  },
+  {
+   "network": "test",
+   "netuid": 96,
+   "role": "flagged",
+   "scan_bad_uids": [
+    10,
+    12,
+    71,
+    72,
+    73,
+    74,
+    75
+   ]
+  },
+  {
+   "network": "test",
+   "netuid": 104,
+   "role": "flagged",
+   "scan_bad_uids": [
+    65,
+    66,
+    67,
+    71,
+    78,
+    79,
+    80,
+    81,
+    82,
+    83,
+    84,
+    85,
+    87,
+    88,
+    91,
+    92
+   ]
+  },
+  {
+   "network": "test",
+   "netuid": 118,
+   "role": "flagged",
+   "scan_bad_uids": [
+    80,
+    89,
+    91,
+    98,
+    100,
+    101,
+    102,
+    103
+   ]
+  },
+  {
+   "network": "test",
+   "netuid": 119,
+   "role": "flagged",
+   "scan_bad_uids": [
+    15
+   ]
+  },
+  {
+   "network": "test",
+   "netuid": 133,
+   "role": "flagged",
+   "scan_bad_uids": [
+    16,
+    19,
+    21
+   ]
+  },
+  {
+   "network": "test",
+   "netuid": 134,
+   "role": "flagged",
+   "scan_bad_uids": [
+    5,
+    8,
+    12,
+    14,
+    15,
+    16,
+    17,
+    18
+   ]
+  },
+  {
+   "network": "test",
+   "netuid": 141,
+   "role": "flagged",
+   "scan_bad_uids": [
+    27,
+    30,
+    31,
+    34
+   ]
+  },
+  {
+   "network": "test",
+   "netuid": 161,
+   "role": "flagged",
+   "scan_bad_uids": [
+    0,
+    1
+   ]
+  },
+  {
+   "network": "test",
+   "netuid": 164,
+   "role": "flagged",
+   "scan_bad_uids": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+   ]
+  },
+  {
+   "network": "test",
+   "netuid": 165,
+   "role": "flagged",
+   "scan_bad_uids": [
+    2
+   ]
+  },
+  {
+   "network": "test",
+   "netuid": 167,
+   "role": "flagged",
+   "scan_bad_uids": [
+    0
+   ]
+  },
+  {
+   "network": "test",
+   "role": "control",
+   "netuid": 301,
+   "served_ipv4_valid": 338,
+   "subnetwork_n": 407
+  },
+  {
+   "network": "test",
+   "role": "control",
+   "netuid": 138,
+   "served_ipv4_valid": 255,
+   "subnetwork_n": 256
+  },
+  {
+   "network": "test",
+   "role": "control",
+   "netuid": 256,
+   "served_ipv4_valid": 253,
+   "subnetwork_n": 256
+  },
+  {
+   "network": "test",
+   "role": "control",
+   "netuid": 366,
+   "served_ipv4_valid": 247,
+   "subnetwork_n": 256
+  },
+  {
+   "network": "test",
+   "role": "control",
+   "netuid": 322,
+   "served_ipv4_valid": 222,
+   "subnetwork_n": 256
+  },
+  {
+   "network": "finney",
+   "role": "control",
+   "netuid": 79,
+   "served_ipv4_valid": 256,
+   "subnetwork_n": 256
+  },
+  {
+   "network": "finney",
+   "role": "control",
+   "netuid": 13,
+   "served_ipv4_valid": 253,
+   "subnetwork_n": 256
+  },
+  {
+   "network": "finney",
+   "role": "control",
+   "netuid": 33,
+   "served_ipv4_valid": 251,
+   "subnetwork_n": 256
+  },
+  {
+   "network": "finney",
+   "role": "control",
+   "netuid": 32,
+   "served_ipv4_valid": 251,
+   "subnetwork_n": 256
+  },
+  {
+   "network": "finney",
+   "role": "control",
+   "netuid": 18,
+   "served_ipv4_valid": 250,
+   "subnetwork_n": 257
+  }
+ ],
+ "cli_checks": [
+  [
+   "test",
+   13
+  ],
+  [
+   "test",
+   104
+  ],
+  [
+   "test",
+   138
+  ]
+ ]
+}

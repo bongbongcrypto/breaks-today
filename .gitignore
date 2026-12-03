@@ -1,0 +1,54 @@
+# Secrets
+.env*
+!.env.example
+.alert.env
+wallet.json
+*.key
+*.pem
+id_rsa*
+*.mnemonic
+*-session-cookie*
+
+# Binaries
+*.exe
+*.bin
+*.dll
+*.so
+
+# Dependencies
+node_modules/
+venv/
+.venv/
+__pycache__/
+*.pyc
+
+# Logs / Cache
+*.log
+logs/
+.cache/
+
+# Probe output (uploaded as Actions artifacts, never committed)
+results.jsonl
+cli.jsonl
+env.json
+pip-freeze.txt
+runs/
+
+# Editors / OS
+.vscode/
+.idea/
+*.swp
+.codex/
+.gemini/
+.cursor/
+.aider*
+.DS_Store
+Thumbs.db
+
+# Local notes (this repo may be published later)
+CLAUDE.md
+PROGRESS.md
+AGENTS.md
+.agents/
+.claude/
+.last-sync
