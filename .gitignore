@@ -32,6 +32,8 @@ results.jsonl
 cli.jsonl
 env.json
 pip-freeze.txt
+wheel-sha256.txt
+wheelhouse/
 runs/
 
 # Editors / OS
