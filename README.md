@@ -1,6 +1,6 @@
 # Breaks Today
 
-Breaks Today will publish a daily grid showing whether the official Bittensor Python SDK's metagraph read works on each testnet and mainnet subnet, in the latest release and in the older versions subnets pin. The plan is in [PROPOSAL.md](PROPOSAL.md) (2026 Bittensor Global Hackathon, Checkpoint #1).
+Breaks Today will publish a daily grid showing whether the official Bittensor Python SDK's metagraph read works on each testnet and mainnet subnet, in the latest release and in the older versions that subnet repos pin. The plan is in [PROPOSAL.md](PROPOSAL.md) (2026 Bittensor Global Hackathon, Checkpoint #1).
 
 ## Status
 
@@ -17,7 +17,7 @@ Four releases have run on the same 36 subnets: 26 testnet subnets flagged by a s
 - 11.3.8 raises `ipaddress.AddressValueError` from `bittensor/metagraph.py:573` (`_axon_endpoint`) on all 26 flagged subnets.
 - 11.1.0 raises the same error from `bittensor/metagraph.py:544` on 25 of them. On testnet subnet 118 it raises `AttributeError: 'str' object has no attribute 'items'` from `bittensor/metagraph.py:500` (`_timelock_round`).
 - 10.5.0 and 10.3.0 do not raise. `Subtensor.metagraph` returns all 26 metagraphs. The probe recorded the returned address for 84 of the 94 out-of-range axons (up to 8 per subnet), and all 84 came back as IPv6-style text with `ip_type` still 4. On testnet subnet 13, UID 29, the stored `ip` 103784026349467 becomes `::5e64:1a06:1f9b`.
-- In every 2026-12-04 run the raw read at block B found the same chain data: 94 out-of-range IPv4 axons across the 26 flagged subnets (3,970 neurons) and none on the controls.
+- In all five runs (2026-12-03 and 2026-12-04 UTC) the raw read at block B found the same chain data: 94 out-of-range IPv4 axons across the 26 flagged subnets (3,970 neurons) and none on the controls.
 - The four 2026-12-04 runs used commit c17a06c, Python 3.12.16 and runtime spec 498. Each release's wheel matched its PyPI sha256; its dependencies were resolved by pip on the day of the run and are listed in that run's `pip-freeze.txt`.
 
 ## Files
