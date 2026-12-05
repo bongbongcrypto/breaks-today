@@ -29,7 +29,7 @@ Four releases have run on the same 36 subnets: 26 testnet subnets flagged by a s
   - The raw read counts the out-of-range IPv4 axons that the typed read saw at B.
 - `probe.py cli` runs two `btcli` forms on a few targets as a diagnostic (11.x only; the 10.x wheel has no `btcli`).
 - `probe.py summary` writes the job summary: the gate verdict for 11.3.8, plain counts for any other release.
-- `.github/workflows/gate.yml` runs on manual dispatch with one input, `sdk_version` (11.3.8, 11.1.0, 10.5.0 or 10.3.0). On a GitHub-hosted runner with Python 3.12 it downloads that wheel, checks its sha256, installs it and runs the steps above. `results.jsonl`, `env.json`, `pip-freeze.txt`, `wheel-sha256.txt` and `cli.jsonl` are kept as run artifacts for 90 days (30 days for run 47176341187).
+- `.github/workflows/gate.yml` runs on manual dispatch with one input, `sdk_version` (11.3.8, 11.1.0, 10.5.0 or 10.3.0). On a GitHub-hosted runner with Python 3.12 it downloads that wheel, checks its sha256, installs it and runs the steps above. `results.jsonl`, `env.json`, `pip-freeze.txt`, `wheel-sha256.txt` and `cli.jsonl` are kept as run artifacts for 90 days (30 days for run 47176341187). Copies of the artifacts of the five runs above are in `results/`, one folder per run, so they can be read without a GitHub sign-in. In the two 10.x copies the `block_hash` field is left out (the block number is kept); the original artifacts have it.
 - `compare.py RUNS_DIR` reads downloaded artifacts and prints, per release, the status counts, red signatures, block range and the cells that differ from the 11.3.8 run. Standard library only.
 
 Everything is read-only: no wallet, no keys, no extrinsics. Endpoints are the public `test` and `finney` entry points.

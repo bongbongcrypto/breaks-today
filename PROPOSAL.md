@@ -94,5 +94,5 @@ Running several released versions against live networks is a standard compatibil
 
 ## Our measurements
 
-- Runs, at https://github.com/bongbongcrypto/breaks-today/actions/runs/ plus the ID: 47176341187 (11.3.8, 2026-12-03), 47308479670 (11.3.8, 12-04), 47308988765 (10.5.0, 12-04), 47309510238 (10.3.0, 12-04), 47309979175 (11.1.0, 12-04). The repo is private at the time of writing; the links open once it is public.
+- Runs, at https://github.com/bongbongcrypto/breaks-today/actions/runs/ plus the ID: 47176341187 (11.3.8, 2026-12-03), 47308479670 (11.3.8, 12-04), 47308988765 (10.5.0, 12-04), 47309510238 (10.3.0, 12-04), 47309979175 (11.1.0, 12-04). Each run's result files are in `results/`; run logs and artifacts need a GitHub sign-in.
 - Blocks: axon scan at testnet 8,581,471 and mainnet 9,642,981; mainnet spec boundaries scanned from 8,200,000 to 9,649,656.

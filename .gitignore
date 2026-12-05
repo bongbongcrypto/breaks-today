@@ -35,6 +35,9 @@ pip-freeze.txt
 wheel-sha256.txt
 wheelhouse/
 runs/
+# Copies of finished run artifacts, kept so they can be read without a sign-in
+!results/
+!results/**
 
 # Editors / OS
 .vscode/
